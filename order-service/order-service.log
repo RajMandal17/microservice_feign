@@ -1,0 +1,357 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< com.example:order-service >----------------------
+[INFO] Building order-service 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.0:run (default-cli) > test-compile @ order-service >>>
+Downloading from central: https://repo.maven.apache.org/maven2/org/hdrhistogram/HdrHistogram/2.1.12/HdrHistogram-2.1.12.jar
+Progress (1): 0.9/174 kBProgress (1): 2.3/174 kBProgress (1): 3.6/174 kBProgress (1): 5.0/174 kBProgress (1): 6.4/174 kBProgress (1): 7.7/174 kBProgress (1): 8.2/174 kBProgress (1): 9.6/174 kBProgress (1): 11/174 kB Progress (1): 12/174 kBProgress (1): 14/174 kBProgress (1): 15/174 kBProgress (1): 16/174 kBProgress (1): 18/174 kBProgress (1): 19/174 kBProgress (1): 21/174 kBProgress (1): 22/174 kBProgress (1): 23/174 kBProgress (1): 25/174 kBProgress (1): 26/174 kBProgress (1): 27/174 kBProgress (1): 29/174 kBProgress (1): 30/174 kBProgress (1): 31/174 kBProgress (1): 33/174 kBProgress (1): 34/174 kBProgress (1): 36/174 kBProgress (1): 37/174 kBProgress (1): 38/174 kBProgress (1): 40/174 kBProgress (1): 41/174 kBProgress (1): 42/174 kBProgress (1): 44/174 kBProgress (1): 45/174 kBProgress (1): 47/174 kBProgress (1): 48/174 kBProgress (1): 49/174 kBProgress (1): 51/174 kBProgress (1): 52/174 kBProgress (1): 53/174 kBProgress (1): 55/174 kBProgress (1): 59/174 kBProgress (1): 63/174 kBProgress (1): 67/174 kBProgress (1): 72/174 kBProgress (1): 76/174 kBProgress (1): 80/174 kBProgress (1): 84/174 kBProgress (1): 89/174 kBProgress (1): 93/174 kBProgress (1): 97/174 kBProgress (1): 101/174 kBProgress (1): 105/174 kBProgress (1): 110/174 kBProgress (1): 114/174 kBProgress (1): 118/174 kBProgress (1): 122/174 kBProgress (1): 127/174 kBProgress (1): 131/174 kBProgress (1): 135/174 kBProgress (1): 139/174 kBProgress (1): 143/174 kBProgress (1): 148/174 kBProgress (1): 152/174 kBProgress (1): 156/174 kBProgress (1): 160/174 kBProgress (1): 165/174 kBProgress (1): 169/174 kBProgress (1): 173/174 kBProgress (1): 174 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/hdrhistogram/HdrHistogram/2.1.12/HdrHistogram-2.1.12.jar (174 kB at 227 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/latencyutils/LatencyUtils/2.0.3/LatencyUtils-2.0.3.jar
+Progress (1): 3.8/30 kBProgress (1): 8.0/30 kBProgress (1): 12/30 kB Progress (1): 16/30 kBProgress (1): 21/30 kBProgress (1): 25/30 kBProgress (1): 29/30 kBProgress (1): 30 kB                      Downloaded from central: https://repo.maven.apache.org/maven2/org/latencyutils/LatencyUtils/2.0.3/LatencyUtils-2.0.3.jar (30 kB at 458 kB/s)
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ order-service ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ order-service ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ order-service ---
+[INFO] skip non existing resourceDirectory /workspaces/microservice_feign/order-service/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ order-service ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.2.0:run (default-cli) < test-compile @ order-service <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.0:run (default-cli) @ order-service ---
+[INFO] Attaching agents: []
+🚀 Starting Order Service with FeignClient on port 8082...
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2025-10-24 12:35:15 - c.e.o.OrderServiceApplication - INFO - Starting OrderServiceApplication using Java 21.0.7 with PID 13014 (/workspaces/microservice_feign/order-service/target/classes started by codespace in /workspaces/microservice_feign/order-service)
+2025-10-24 12:35:15 - c.e.o.OrderServiceApplication - DEBUG - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-10-24 12:35:15 - c.e.o.OrderServiceApplication - INFO - No active profile set, falling back to 1 default profile: "default"
+2025-10-24 12:35:16 - o.s.cloud.context.scope.GenericScope - INFO - BeanFactory id=f882f753-f0c6-362f-a8d9-540994562aa8
+2025-10-24 12:35:16 - o.s.b.w.e.tomcat.TomcatWebServer - INFO - Tomcat initialized with port 8082 (http)
+2025-10-24 12:35:16 - o.a.catalina.core.StandardService - INFO - Starting service [Tomcat]
+2025-10-24 12:35:16 - o.a.catalina.core.StandardEngine - INFO - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-10-24 12:35:16 - o.a.c.c.C.[Tomcat].[localhost].[/] - INFO - Initializing Spring embedded WebApplicationContext
+2025-10-24 12:35:16 - o.s.b.w.s.c.ServletWebServerApplicationContext - INFO - Root WebApplicationContext: initialization completed in 1530 ms
+2025-10-24 12:35:17 - o.s.b.a.e.web.EndpointLinksResolver - INFO - Exposing 3 endpoint(s) beneath base path '/actuator'
+2025-10-24 12:35:17 - o.s.b.w.e.tomcat.TomcatWebServer - INFO - Tomcat started on port 8082 (http) with context path ''
+2025-10-24 12:35:17 - c.e.o.OrderServiceApplication - INFO - Started OrderServiceApplication in 3.068 seconds (process running for 3.462)
+✅ Order Service started successfully!
+🔗 FeignClient enabled - ProductClient is ready to use!
+2025-10-24 12:35:19 - o.a.c.c.C.[Tomcat].[localhost].[/] - INFO - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-24 12:35:19 - o.s.web.servlet.DispatcherServlet - INFO - Initializing Servlet 'dispatcherServlet'
+2025-10-24 12:35:19 - o.s.web.servlet.DispatcherServlet - INFO - Completed initialization in 2 ms
+🎮 OrderController: Checking ProductService health
+🏥 OrderService: Checking ProductService health
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductServiceHealth] ---> GET http://localhost:8081/products/health HTTP/1.1
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductServiceHealth] ---> END HTTP (0-byte body)
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductServiceHealth] <--- HTTP/1.1 200 (15ms)
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductServiceHealth] connection: keep-alive
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductServiceHealth] content-length: 45
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductServiceHealth] content-type: text/plain;charset=UTF-8
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductServiceHealth] date: Fri, 24 Oct 2025 12:35:40 GMT
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductServiceHealth] keep-alive: timeout=60
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductServiceHealth] 
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductServiceHealth] Product Service is running on port 8081! 🚀
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductServiceHealth] <--- END HTTP (45-byte body)
+🎭 CustomDecoder: Decoding response for type: class java.lang.String
+📊 CustomDecoder: Response status: 200
+🔗 CustomDecoder: Response headers: {connection=[keep-alive], content-length=[45], content-type=[text/plain;charset=UTF-8], date=[Fri, 24 Oct 2025 12:35:40 GMT], keep-alive=[timeout=60]}
+❌ OrderService: ProductService is DOWN: Unrecognized token 'Product': was expecting (JSON String, Number, Array, Object or token 'null', 'true' or 'false')
+ at [Source: (BufferedReader); line: 1, column: 8] reading GET http://localhost:8081/products/health
+🎮 OrderController: Getting product catalog with filters
+📊 OrderService: Fetching product catalog with filters
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] ---> GET http://localhost:8081/products HTTP/1.1
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] ---> END HTTP (0-byte body)
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] <--- HTTP/1.1 200 (4ms)
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] connection: keep-alive
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] content-type: application/json
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] date: Fri, 24 Oct 2025 12:35:40 GMT
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] keep-alive: timeout=60
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] transfer-encoding: chunked
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] 
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] [{"id":1,"name":"Laptop","price":999.99,"description":"High-performance laptop","category":"Electronics","stock":10},{"id":2,"name":"Phone","price":699.99,"description":"Latest smartphone","category":"Electronics","stock":25},{"id":3,"name":"Book","price":29.99,"description":"Programming book","category":"Books","stock":50},{"id":4,"name":"Coffee Mug","price":15.99,"description":"Ceramic coffee mug","category":"Kitchen","stock":100}]
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] <--- END HTTP (437-byte body)
+🎭 CustomDecoder: Decoding response for type: org.springframework.http.ResponseEntity<java.util.List<com.example.orderservice.model.Product>>
+📊 CustomDecoder: Response status: 200
+🔗 CustomDecoder: Response headers: {connection=[keep-alive], content-type=[application/json], date=[Fri, 24 Oct 2025 12:35:40 GMT], keep-alive=[timeout=60], transfer-encoding=[chunked]}
+❌ OrderService: Error fetching product catalog: Cannot deserialize value of type `org.springframework.http.ResponseEntity<java.util.List<com.example.orderservice.model.Product>>` from Array value (token `JsonToken.START_ARRAY`)
+ at [Source: (BufferedReader); line: 1, column: 1] reading GET http://localhost:8081/products
+🎮 OrderController: Getting product catalog with filters
+📊 OrderService: Fetching product catalog with filters
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] ---> GET http://localhost:8081/products?category=Electronics HTTP/1.1
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] ---> END HTTP (0-byte body)
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] <--- HTTP/1.1 200 (3ms)
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] connection: keep-alive
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] content-type: application/json
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] date: Fri, 24 Oct 2025 12:35:40 GMT
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] keep-alive: timeout=60
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] transfer-encoding: chunked
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] 
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] [{"id":1,"name":"Laptop","price":999.99,"description":"High-performance laptop","category":"Electronics","stock":10},{"id":2,"name":"Phone","price":699.99,"description":"Latest smartphone","category":"Electronics","stock":25}]
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] <--- END HTTP (226-byte body)
+🎭 CustomDecoder: Decoding response for type: org.springframework.http.ResponseEntity<java.util.List<com.example.orderservice.model.Product>>
+📊 CustomDecoder: Response status: 200
+🔗 CustomDecoder: Response headers: {connection=[keep-alive], content-type=[application/json], date=[Fri, 24 Oct 2025 12:35:40 GMT], keep-alive=[timeout=60], transfer-encoding=[chunked]}
+❌ OrderService: Error fetching product catalog: Cannot deserialize value of type `org.springframework.http.ResponseEntity<java.util.List<com.example.orderservice.model.Product>>` from Array value (token `JsonToken.START_ARRAY`)
+ at [Source: (BufferedReader); line: 1, column: 1] reading GET http://localhost:8081/products?category=Electronics
+🎮 OrderController: Getting product catalog with filters
+📊 OrderService: Fetching product catalog with filters
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] ---> GET http://localhost:8081/products?minPrice=50.0&maxPrice=1000.0 HTTP/1.1
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] ---> END HTTP (0-byte body)
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] <--- HTTP/1.1 200 (4ms)
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] connection: keep-alive
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] content-type: application/json
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] date: Fri, 24 Oct 2025 12:35:40 GMT
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] keep-alive: timeout=60
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] transfer-encoding: chunked
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] 
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] [{"id":1,"name":"Laptop","price":999.99,"description":"High-performance laptop","category":"Electronics","stock":10},{"id":2,"name":"Phone","price":699.99,"description":"Latest smartphone","category":"Electronics","stock":25}]
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] <--- END HTTP (226-byte body)
+🎭 CustomDecoder: Decoding response for type: org.springframework.http.ResponseEntity<java.util.List<com.example.orderservice.model.Product>>
+📊 CustomDecoder: Response status: 200
+🔗 CustomDecoder: Response headers: {connection=[keep-alive], content-type=[application/json], date=[Fri, 24 Oct 2025 12:35:40 GMT], keep-alive=[timeout=60], transfer-encoding=[chunked]}
+❌ OrderService: Error fetching product catalog: Cannot deserialize value of type `org.springframework.http.ResponseEntity<java.util.List<com.example.orderservice.model.Product>>` from Array value (token `JsonToken.START_ARRAY`)
+ at [Source: (BufferedReader); line: 1, column: 1] reading GET http://localhost:8081/products?minPrice=50.0&maxPrice=1000.0
+🎮 OrderController: Getting product catalog with filters
+📊 OrderService: Fetching product catalog with filters
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] ---> GET http://localhost:8081/products?category=Electronics&minPrice=500.0 HTTP/1.1
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] ---> END HTTP (0-byte body)
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] <--- HTTP/1.1 200 (3ms)
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] connection: keep-alive
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] content-type: application/json
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] date: Fri, 24 Oct 2025 12:35:40 GMT
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] keep-alive: timeout=60
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] transfer-encoding: chunked
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] 
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] [{"id":1,"name":"Laptop","price":999.99,"description":"High-performance laptop","category":"Electronics","stock":10},{"id":2,"name":"Phone","price":699.99,"description":"Latest smartphone","category":"Electronics","stock":25}]
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] <--- END HTTP (226-byte body)
+🎭 CustomDecoder: Decoding response for type: org.springframework.http.ResponseEntity<java.util.List<com.example.orderservice.model.Product>>
+📊 CustomDecoder: Response status: 200
+🔗 CustomDecoder: Response headers: {connection=[keep-alive], content-type=[application/json], date=[Fri, 24 Oct 2025 12:35:40 GMT], keep-alive=[timeout=60], transfer-encoding=[chunked]}
+❌ OrderService: Error fetching product catalog: Cannot deserialize value of type `org.springframework.http.ResponseEntity<java.util.List<com.example.orderservice.model.Product>>` from Array value (token `JsonToken.START_ARRAY`)
+ at [Source: (BufferedReader); line: 1, column: 1] reading GET http://localhost:8081/products?category=Electronics&minPrice=500.0
+🎮 OrderController: Creating order for customer: customer123
+🏪 OrderService: Creating order for customer: customer123
+🔍 OrderService: Fetching details for products: [1]
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] ---> GET http://localhost:8081/products/1 HTTP/1.1
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] ---> END HTTP (0-byte body)
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] <--- HTTP/1.1 200 (103ms)
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] connection: keep-alive
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] content-type: application/json
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] date: Fri, 24 Oct 2025 12:35:40 GMT
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] keep-alive: timeout=60
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] transfer-encoding: chunked
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] 
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] {"id":1,"name":"Laptop","price":999.99,"description":"High-performance laptop","category":"Electronics","stock":10}
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] <--- END HTTP (115-byte body)
+🎭 CustomDecoder: Decoding response for type: org.springframework.http.ResponseEntity<com.example.orderservice.model.Product>
+📊 CustomDecoder: Response status: 200
+🔗 CustomDecoder: Response headers: {connection=[keep-alive], content-type=[application/json], date=[Fri, 24 Oct 2025 12:35:40 GMT], keep-alive=[timeout=60], transfer-encoding=[chunked]}
+❌ OrderService: Error fetching product 1: Cannot construct instance of `org.springframework.http.ResponseEntity` (no Creators, like default constructor, exist): cannot deserialize from Object value (no delegate- or property-based Creator)
+ at [Source: (BufferedReader); line: 1, column: 2] reading GET http://localhost:8081/products/1
+✅ OrderService: Order created successfully with ID: 1
+🎮 OrderController: Creating order for customer: customer456
+🏪 OrderService: Creating order for customer: customer456
+🔍 OrderService: Fetching details for products: [1, 2]
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] ---> GET http://localhost:8081/products/1 HTTP/1.1
+2025-10-24 12:35:40 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] ---> END HTTP (0-byte body)
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] <--- HTTP/1.1 200 (103ms)
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] connection: keep-alive
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] content-type: application/json
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] date: Fri, 24 Oct 2025 12:35:40 GMT
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] keep-alive: timeout=60
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] transfer-encoding: chunked
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] 
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] {"id":1,"name":"Laptop","price":999.99,"description":"High-performance laptop","category":"Electronics","stock":10}
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] <--- END HTTP (115-byte body)
+🎭 CustomDecoder: Decoding response for type: org.springframework.http.ResponseEntity<com.example.orderservice.model.Product>
+📊 CustomDecoder: Response status: 200
+🔗 CustomDecoder: Response headers: {connection=[keep-alive], content-type=[application/json], date=[Fri, 24 Oct 2025 12:35:40 GMT], keep-alive=[timeout=60], transfer-encoding=[chunked]}
+❌ OrderService: Error fetching product 1: Cannot construct instance of `org.springframework.http.ResponseEntity` (no Creators, like default constructor, exist): cannot deserialize from Object value (no delegate- or property-based Creator)
+ at [Source: (BufferedReader); line: 1, column: 2] reading GET http://localhost:8081/products/1
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] ---> GET http://localhost:8081/products/2 HTTP/1.1
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] ---> END HTTP (0-byte body)
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] <--- HTTP/1.1 200 (103ms)
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] connection: keep-alive
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] content-type: application/json
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] date: Fri, 24 Oct 2025 12:35:40 GMT
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] keep-alive: timeout=60
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] transfer-encoding: chunked
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] 
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] {"id":2,"name":"Phone","price":699.99,"description":"Latest smartphone","category":"Electronics","stock":25}
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] <--- END HTTP (108-byte body)
+🎭 CustomDecoder: Decoding response for type: org.springframework.http.ResponseEntity<com.example.orderservice.model.Product>
+📊 CustomDecoder: Response status: 200
+🔗 CustomDecoder: Response headers: {connection=[keep-alive], content-type=[application/json], date=[Fri, 24 Oct 2025 12:35:40 GMT], keep-alive=[timeout=60], transfer-encoding=[chunked]}
+❌ OrderService: Error fetching product 2: Cannot construct instance of `org.springframework.http.ResponseEntity` (no Creators, like default constructor, exist): cannot deserialize from Object value (no delegate- or property-based Creator)
+ at [Source: (BufferedReader); line: 1, column: 2] reading GET http://localhost:8081/products/2
+✅ OrderService: Order created successfully with ID: 2
+🎮 OrderController: Creating order for customer: customer789
+🏪 OrderService: Creating order for customer: customer789
+🔍 OrderService: Fetching details for products: [999]
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] ---> GET http://localhost:8081/products/999 HTTP/1.1
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] ---> END HTTP (0-byte body)
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] <--- HTTP/1.1 404 (104ms)
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] connection: keep-alive
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] content-length: 0
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] date: Fri, 24 Oct 2025 12:35:40 GMT
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] keep-alive: timeout=60
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] <--- END HTTP (0-byte body)
+❌ CustomErrorDecoder: Handling error for method: ProductClient#getProductById(Long)
+📊 CustomErrorDecoder: Response status: 404
+📝 CustomErrorDecoder: Error response body: No response body
+❌ OrderService: Error fetching product 999: Product not found: No response body
+✅ OrderService: Order created successfully with ID: 3
+🎮 OrderController: Getting all orders
+📋 OrderService: Fetching all orders, count: 3
+🎮 OrderController: Getting order by ID: 1
+🔍 OrderService: Fetching order by ID: 1
+🎮 OrderController: Refreshing products for order: 1
+🔄 OrderService: Updating product info for order: 1
+🔍 OrderService: Fetching order by ID: 1
+🔍 OrderService: Fetching details for products: [1]
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] ---> GET http://localhost:8081/products/1 HTTP/1.1
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] ---> END HTTP (0-byte body)
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] <--- HTTP/1.1 200 (104ms)
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] connection: keep-alive
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] content-type: application/json
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] date: Fri, 24 Oct 2025 12:35:41 GMT
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] keep-alive: timeout=60
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] transfer-encoding: chunked
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] 
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] {"id":1,"name":"Laptop","price":999.99,"description":"High-performance laptop","category":"Electronics","stock":10}
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] <--- END HTTP (115-byte body)
+🎭 CustomDecoder: Decoding response for type: org.springframework.http.ResponseEntity<com.example.orderservice.model.Product>
+📊 CustomDecoder: Response status: 200
+🔗 CustomDecoder: Response headers: {connection=[keep-alive], content-type=[application/json], date=[Fri, 24 Oct 2025 12:35:41 GMT], keep-alive=[timeout=60], transfer-encoding=[chunked]}
+❌ OrderService: Error fetching product 1: Cannot construct instance of `org.springframework.http.ResponseEntity` (no Creators, like default constructor, exist): cannot deserialize from Object value (no delegate- or property-based Creator)
+ at [Source: (BufferedReader); line: 1, column: 2] reading GET http://localhost:8081/products/1
+✅ OrderService: Order updated successfully
+🎮 OrderController: Getting order by ID: 999
+🔍 OrderService: Fetching order by ID: 999
+🎮 OrderController: Getting product catalog with filters
+🎮 OrderController: Getting product catalog with filters
+📊 OrderService: Fetching product catalog with filters
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] ---> GET http://localhost:8081/products HTTP/1.1
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] ---> END HTTP (0-byte body)
+📊 OrderService: Fetching product catalog with filters
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] ---> GET http://localhost:8081/products HTTP/1.1
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] ---> END HTTP (0-byte body)
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] <--- HTTP/1.1 200 (4ms)
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] connection: keep-alive
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] content-type: application/json
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] date: Fri, 24 Oct 2025 12:35:41 GMT
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] keep-alive: timeout=60
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] transfer-encoding: chunked
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] 
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] [{"id":1,"name":"Updated Laptop","price":899.99,"description":"Updated description","category":"Electronics","stock":15},{"id":2,"name":"Phone","price":699.99,"description":"Latest smartphone","category":"Electronics","stock":25},{"id":3,"name":"Book","price":29.99,"description":"Programming book","category":"Books","stock":50},{"id":4,"name":"Coffee Mug","price":15.99,"description":"Ceramic coffee mug","category":"Kitchen","stock":100},{"id":5,"name":"New Laptop","price":1299.99,"description":"Gaming laptop","category":"Electronics","stock":5}]
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] <--- END HTTP (551-byte body)
+🎭 CustomDecoder: Decoding response for type: org.springframework.http.ResponseEntity<java.util.List<com.example.orderservice.model.Product>>
+📊 CustomDecoder: Response status: 200
+🔗 CustomDecoder: Response headers: {connection=[keep-alive], content-type=[application/json], date=[Fri, 24 Oct 2025 12:35:41 GMT], keep-alive=[timeout=60], transfer-encoding=[chunked]}
+❌ OrderService: Error fetching product catalog: Cannot deserialize value of type `org.springframework.http.ResponseEntity<java.util.List<com.example.orderservice.model.Product>>` from Array value (token `JsonToken.START_ARRAY`)
+ at [Source: (BufferedReader); line: 1, column: 1] reading GET http://localhost:8081/products
+🎮 OrderController: Getting product catalog with filters
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] <--- HTTP/1.1 200 (15ms)
+📊 OrderService: Fetching product catalog with filters
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] ---> GET http://localhost:8081/products HTTP/1.1
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] ---> END HTTP (0-byte body)
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] connection: keep-alive
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] content-type: application/json
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] date: Fri, 24 Oct 2025 12:35:41 GMT
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] keep-alive: timeout=60
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] transfer-encoding: chunked
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] 
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] [{"id":1,"name":"Updated Laptop","price":899.99,"description":"Updated description","category":"Electronics","stock":15},{"id":2,"name":"Phone","price":699.99,"description":"Latest smartphone","category":"Electronics","stock":25},{"id":3,"name":"Book","price":29.99,"description":"Programming book","category":"Books","stock":50},{"id":4,"name":"Coffee Mug","price":15.99,"description":"Ceramic coffee mug","category":"Kitchen","stock":100},{"id":5,"name":"New Laptop","price":1299.99,"description":"Gaming laptop","category":"Electronics","stock":5}]
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] <--- END HTTP (551-byte body)
+🎭 CustomDecoder: Decoding response for type: org.springframework.http.ResponseEntity<java.util.List<com.example.orderservice.model.Product>>
+📊 CustomDecoder: Response status: 200
+🔗 CustomDecoder: Response headers: {connection=[keep-alive], content-type=[application/json], date=[Fri, 24 Oct 2025 12:35:41 GMT], keep-alive=[timeout=60], transfer-encoding=[chunked]}
+🎮 OrderController: Getting product catalog with filters
+📊 OrderService: Fetching product catalog with filters
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] ---> GET http://localhost:8081/products HTTP/1.1
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] ---> END HTTP (0-byte body)
+❌ OrderService: Error fetching product catalog: Cannot deserialize value of type `org.springframework.http.ResponseEntity<java.util.List<com.example.orderservice.model.Product>>` from Array value (token `JsonToken.START_ARRAY`)
+ at [Source: (BufferedReader); line: 1, column: 1] reading GET http://localhost:8081/products
+🎮 OrderController: Getting product catalog with filters
+📊 OrderService: Fetching product catalog with filters
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] <--- HTTP/1.1 200 (5ms)
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] connection: keep-alive
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] content-type: application/json
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] date: Fri, 24 Oct 2025 12:35:41 GMT
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] keep-alive: timeout=60
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] transfer-encoding: chunked
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] ---> GET http://localhost:8081/products HTTP/1.1
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] ---> END HTTP (0-byte body)
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] 
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] [{"id":1,"name":"Updated Laptop","price":899.99,"description":"Updated description","category":"Electronics","stock":15},{"id":2,"name":"Phone","price":699.99,"description":"Latest smartphone","category":"Electronics","stock":25},{"id":3,"name":"Book","price":29.99,"description":"Programming book","category":"Books","stock":50},{"id":4,"name":"Coffee Mug","price":15.99,"description":"Ceramic coffee mug","category":"Kitchen","stock":100},{"id":5,"name":"New Laptop","price":1299.99,"description":"Gaming laptop","category":"Electronics","stock":5}]
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] <--- END HTTP (551-byte body)
+🎭 CustomDecoder: Decoding response for type: org.springframework.http.ResponseEntity<java.util.List<com.example.orderservice.model.Product>>
+📊 CustomDecoder: Response status: 200
+🔗 CustomDecoder: Response headers: {connection=[keep-alive], content-type=[application/json], date=[Fri, 24 Oct 2025 12:35:41 GMT], keep-alive=[timeout=60], transfer-encoding=[chunked]}
+❌ OrderService: Error fetching product catalog: Cannot deserialize value of type `org.springframework.http.ResponseEntity<java.util.List<com.example.orderservice.model.Product>>` from Array value (token `JsonToken.START_ARRAY`)
+ at [Source: (BufferedReader); line: 1, column: 1] reading GET http://localhost:8081/products
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] <--- HTTP/1.1 200 (8ms)
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] connection: keep-alive
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] content-type: application/json
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] date: Fri, 24 Oct 2025 12:35:41 GMT
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] keep-alive: timeout=60
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] transfer-encoding: chunked
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] 
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] [{"id":1,"name":"Updated Laptop","price":899.99,"description":"Updated description","category":"Electronics","stock":15},{"id":2,"name":"Phone","price":699.99,"description":"Latest smartphone","category":"Electronics","stock":25},{"id":3,"name":"Book","price":29.99,"description":"Programming book","category":"Books","stock":50},{"id":4,"name":"Coffee Mug","price":15.99,"description":"Ceramic coffee mug","category":"Kitchen","stock":100},{"id":5,"name":"New Laptop","price":1299.99,"description":"Gaming laptop","category":"Electronics","stock":5}]
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] <--- END HTTP (551-byte body)
+🎭 CustomDecoder: Decoding response for type: org.springframework.http.ResponseEntity<java.util.List<com.example.orderservice.model.Product>>
+📊 CustomDecoder: Response status: 200
+🔗 CustomDecoder: Response headers: {connection=[keep-alive], content-type=[application/json], date=[Fri, 24 Oct 2025 12:35:41 GMT], keep-alive=[timeout=60], transfer-encoding=[chunked]}
+❌ OrderService: Error fetching product catalog: Cannot deserialize value of type `org.springframework.http.ResponseEntity<java.util.List<com.example.orderservice.model.Product>>` from Array value (token `JsonToken.START_ARRAY`)
+ at [Source: (BufferedReader); line: 1, column: 1] reading GET http://localhost:8081/products
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] <--- HTTP/1.1 200 (8ms)
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] connection: keep-alive
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] content-type: application/json
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] date: Fri, 24 Oct 2025 12:35:41 GMT
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] keep-alive: timeout=60
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] transfer-encoding: chunked
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] 
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] [{"id":1,"name":"Updated Laptop","price":899.99,"description":"Updated description","category":"Electronics","stock":15},{"id":2,"name":"Phone","price":699.99,"description":"Latest smartphone","category":"Electronics","stock":25},{"id":3,"name":"Book","price":29.99,"description":"Programming book","category":"Books","stock":50},{"id":4,"name":"Coffee Mug","price":15.99,"description":"Ceramic coffee mug","category":"Kitchen","stock":100},{"id":5,"name":"New Laptop","price":1299.99,"description":"Gaming laptop","category":"Electronics","stock":5}]
+2025-10-24 12:35:41 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getAllProducts] <--- END HTTP (551-byte body)
+🎭 CustomDecoder: Decoding response for type: org.springframework.http.ResponseEntity<java.util.List<com.example.orderservice.model.Product>>
+📊 CustomDecoder: Response status: 200
+🔗 CustomDecoder: Response headers: {connection=[keep-alive], content-type=[application/json], date=[Fri, 24 Oct 2025 12:35:41 GMT], keep-alive=[timeout=60], transfer-encoding=[chunked]}
+❌ OrderService: Error fetching product catalog: Cannot deserialize value of type `org.springframework.http.ResponseEntity<java.util.List<com.example.orderservice.model.Product>>` from Array value (token `JsonToken.START_ARRAY`)
+ at [Source: (BufferedReader); line: 1, column: 1] reading GET http://localhost:8081/products
+🎮 OrderController: Creating order for customer: interview-demo
+🏪 OrderService: Creating order for customer: interview-demo
+🔍 OrderService: Fetching details for products: [1]
+2025-10-24 12:37:01 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] ---> GET http://localhost:8081/products/1 HTTP/1.1
+2025-10-24 12:37:01 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] ---> END HTTP (0-byte body)
+2025-10-24 12:37:01 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] <--- HTTP/1.1 200 (105ms)
+2025-10-24 12:37:01 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] connection: keep-alive
+2025-10-24 12:37:01 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] content-type: application/json
+2025-10-24 12:37:01 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] date: Fri, 24 Oct 2025 12:37:01 GMT
+2025-10-24 12:37:01 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] keep-alive: timeout=60
+2025-10-24 12:37:01 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] transfer-encoding: chunked
+2025-10-24 12:37:01 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] 
+2025-10-24 12:37:01 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] {"id":1,"name":"Updated Laptop","price":899.99,"description":"Updated description","category":"Electronics","stock":15}
+2025-10-24 12:37:01 - c.e.orderservice.feign.ProductClient - DEBUG - [ProductClient#getProductById] <--- END HTTP (119-byte body)
+🎭 CustomDecoder: Decoding response for type: org.springframework.http.ResponseEntity<com.example.orderservice.model.Product>
+📊 CustomDecoder: Response status: 200
+🔗 CustomDecoder: Response headers: {connection=[keep-alive], content-type=[application/json], date=[Fri, 24 Oct 2025 12:37:01 GMT], keep-alive=[timeout=60], transfer-encoding=[chunked]}
+❌ OrderService: Error fetching product 1: Cannot construct instance of `org.springframework.http.ResponseEntity` (no Creators, like default constructor, exist): cannot deserialize from Object value (no delegate- or property-based Creator)
+ at [Source: (BufferedReader); line: 1, column: 2] reading GET http://localhost:8081/products/1
+✅ OrderService: Order created successfully with ID: 4

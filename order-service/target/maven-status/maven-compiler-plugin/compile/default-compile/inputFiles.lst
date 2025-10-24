@@ -1,0 +1,7 @@
+/workspaces/microservice_feign/order-service/src/main/java/com/example/orderservice/feign/ProductClientConfig.java
+/workspaces/microservice_feign/order-service/src/main/java/com/example/orderservice/model/Product.java
+/workspaces/microservice_feign/order-service/src/main/java/com/example/orderservice/model/Order.java
+/workspaces/microservice_feign/order-service/src/main/java/com/example/orderservice/controller/OrderController.java
+/workspaces/microservice_feign/order-service/src/main/java/com/example/orderservice/service/OrderService.java
+/workspaces/microservice_feign/order-service/src/main/java/com/example/orderservice/OrderServiceApplication.java
+/workspaces/microservice_feign/order-service/src/main/java/com/example/orderservice/feign/ProductClient.java
